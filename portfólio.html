@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--PARTE NAO VIZUALIZADA PELO USUARIO-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title> <!--TITULO DA PAGINA-->
+    <!--LINK PARA PAGINA CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- LINK PARA PAGINA JAVASCRIPT COM 'DEFER' PARA CARREGAR O CONTEUDO JAVA SCRIPT JUNTO COM HTML -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<!--PARTE VIZUALIZADA PELO USUARIO-->
+<body>
+    <!--HEADER-->
+    <header>
+
+        <!--TITULO-->
+        <div>
+            <h1>Aplicação Web e Móveis: TRABALHO</h1>
+        </div>
+
+        <!--MENU DE INFORMACOES-->
+        <nav id="menu">
+            <a href="index.html" class="outros">Sobre Mim</a>
+            <a href="formação.html" class="outros">Formação</a>
+            <a href="portfólio.html" class="portfolio">Portfólio</a>
+            <a href="contato.html" class="outros">Contato</a>
+        </nav>
+
+        <!-- BOTAO PARA ESCONDER E MOSTRAR MENU -->
+        <button type="button" id="esconderMenu" onclick="esconderMenu()">↕</button>
+                
+    </header>
+
+    <!--BODY-->
+    <div id="body">
+
+        <!--LINKS GITHUB PARA TRABALHOS ANTERIORES EM FORMA DE TABELA-->
+            <table class="portfolio">
+            <tr> <!--NOVA LINHA-->
+                <!--LINK DENTRO DA CELULA DE 'TITULO' DE UMA TABELA/AGE COMO UM SUBTITULO-->
+                <th><a href="https://github.com/KhadijaOmais/Trabalho_Banco_de_Dados_Relacional">Trabalho: Banco de Dados Relacional</a></th>
+            </tr>
+            <tr>
+                <th><a href="https://github.com/KhadijaOmais/Trabalho_L-gica_de_Programa-o_e_Algoritmos">Trabalho: Lógica de Programação e Algoritmos</a></th>
+            </tr>
+            <tr>
+            <th><a href="https://github.com/KhadijaOmais/Trabalho_An-lise_e_Modelagem_de_Sistemas">Trabalho: Análise e Modelagem de Sistemas</a></th>
+            </tr>
+            </table>
+
+    </div>
+
+    <!--FOOTER-->
+    <footer>
+        <b>Aluno:</b> Khadija Jamal Omais <b>RU:</b> 5482002
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--PARTE NAO VIZUALIZADA PELO USUARIO-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim</title> <!--TITULO DA PAGINA-->
+    <!--LINK PARA PAGINA CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- LINK PARA PAGINA JAVASCRIPT COM 'DEFER' PARA CARREGAR O CONTEUDO JAVA SCRIPT JUNTO COM HTML -->
+    <script src="js/script.js" defer></script>
+    
+</head>
+
+<!--PARTE VIZUALIZADA PELO USUARIO-->
+<body>
+    <!--HEADER-->
+    <header>
+
+        <!--TITULO-->
+        <div>
+            <h1>Aplicação Web e Móveis: TRABALHO</h1>
+        </div>
+
+        <!--MENU DE INFORMACOES-->
+        <nav id="menu"> <!--ID UTILIZADO NO JAVASCRIPT-->
+            <!--CLASSES DIRERENTES PARA TER ESTILOS DIFERENTES NO CSS-->
+            <a href="index.html" class="sobremim">Sobre Mim</a>
+            <a href="formação.html" class="outros">Formação</a>
+            <a href="portfólio.html" class="outros">Portfólio</a>
+            <a href="contato.html" class="outros">Contato</a>
+        </nav>
+
+        <!-- BOTAO DE ESCONDER E MOSTRAR MENU -->
+        <button type="button" id="esconderMenu" onclick="esconderMenu()">↕</button>  <!--QUANDO FOR APERTADO SEGUIRA OS COMANDOS JAVASCRIPT DA FUNCAO-->
+                
+    </header>
+
+    <!--BODY-->
+    <div id="body">
+
+        <!--SUBTITULOS + PARAGRAFOS-->
+        <div class="sub">
+            <h3>Apresentação</h3>
+        </div>
+
+        <div class="p">
+            <p>Me chamo Khadija Jamal Omais e estudo Engenharia de Software na UNINTER.<br>Tenho 20 anos, e sou nascida em Cuiabá, Mato Grosso. Morei no Brasil, Canadá e Líbano em partições durante a minha vida. Por consequência disso, considero ter uma visão maior do mundo.<br>
+            Hoje, moro em Cuiabá com meus pais, meu irmão e minhas duas gatas.  
+            </p>
+        </div>
+
+        <div class="sub">
+            <h3>Hobbies</h3>
+        </div>
+
+        <div class="p">
+            <p>Levo prazer em cozinhar, exercitar(a mente e o corpo), ler, escrever, memorizar, editar e tudo que posso realizar com as mãos.
+                <br>Hoje, estou no caminho do aprendizado da IT, algo que aciona minha curiosidade e vontade de aprender. 
+            </p>
+        </div>
+
+    </div>
+
+    <!--FOOTER-->
+    <footer>
+        <b>Aluno:</b> Khadija Jamal Omais <b>RU:</b> 5482002 <!-- NEGRITA ALGUMAS PARTES-->
+    </footer>
+    
+</body>
+</html>

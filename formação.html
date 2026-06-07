@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--PARTE NAO VIZUALIZADA PELO USUARIO-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação</title> <!--TITULO DA PAGINA-->
+    <!--LINK PARA PAGINA CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- LINK PARA PAGINA JAVASCRIPT COM 'DEFER' PARA CARREGAR O CONTEUDO JAVA SCRIPT JUNTO COM HTML -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<!--PARTE VIZUALIZADA PELO USUARIO-->
+<body>
+    <!--HEADER-->
+    <header>
+
+        <!--TITULO-->
+        <div>
+            <h1>Aplicação Web e Móveis: TRABALHO</h1>
+        </div>
+
+        <!--MENU DE INFORMACOES-->
+        <nav id="menu">
+            <a href="index.html" class="outros">Sobre Mim</a>
+            <a href="formação.html" class="formação">Formação</a>
+            <a href="portfólio.html" class="outros">Portfólio</a>
+            <a href="contato.html" class="outros">Contato</a>
+        </nav>
+
+        <!-- BOTAO PARA ESCONDER E MOSTRAR MENU -->
+        <button type="button" id="esconderMenu" onclick="esconderMenu()">↕</button>
+                
+    </header>
+
+    <!--BODY-->
+    <div id="body">
+
+        <!--SUBTITULOS + LISTAS ORDENADAS COM CONTEUDO DE UM CURRICULO-->
+        <div class="sub">
+            <h3>Educação:</h3>
+        </div>
+
+        <!--LISTA NAO ORDENADA PARA ORGANIZACAO-->
+        <ul class="p">  <!--MESMA CLASSE QUE PARAGRAFOS DA PAGINA SOBRE MIM PARA ESTILO IGUAL-->
+            <li><b>UNINTER, Brasil (2025-2029)</b><br><b>Bacharelado em Engenharia de Software</b><br><b>Disciplinas Relevantes:</b> Análise e Modelagem de Sistemas, Lógica de Programação e Algoritmos, Banco de Dados Relacional(SQL), Fundamentos de Desenvolvimento de Software, Fundamentos da Computação, Fundamentos de Sistema de Informação, Fundamentos de Design de Sistemas e Fundamentos de Infraestrutura da Tecnologia da Informação.</li>
+            <br> <!--ESPACAMENTO MAIOR ENTRE ELEMENTOS DA LISTA-->
+            <li><b>Colégio Salesiano São Gonçalo, Brasil (Completo 2023)</b><br><b>Diploma Ensino Médio</b></li>
+            
+        </ul>
+
+        <div class="sub">
+            <h3>Cursos:</h3>
+        </div>
+
+        <ul class="p">
+            <li><b>ZAD Academy (2024-2026)</b></li> <br>
+            <li><b>Cisco Networking Academy, Python Institute (2026-2027)</b> <br>Python Essentials 1</li>
+        </ul>
+
+        <div class="sub">
+            <h3>Idiomas:</h3>
+        </div>
+
+        <div class="p">
+            <li><b>Português:</b> Nativo</li>
+            <li><b>Inglês:</b> Fluente</li>
+            <li><b>Árabe:</b> Proficiência elementar</li>
+        </div>
+
+    </div>
+
+    <!--FOOTER-->
+    <footer>
+        <b>Aluno:</b> Khadija Jamal Omais <b>RU:</b> 5482002
+    </footer>
+    
+</body>
+</html>
+

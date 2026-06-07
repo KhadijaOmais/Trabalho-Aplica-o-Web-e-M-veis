@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--PARTE NAO VIZUALIZADA PELO USUARIO-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title> <!--TITULO DA PAGINA-->
+    <!--LINK PARA PAGINA CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- LINK PARA PAGINA JAVASCRIPT COM 'DEFER' PARA CARREGAR O CONTEUDO JAVA SCRIPT JUNTO COM HTML -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<!--PARTE VIZUALIZADA PELO USUARIO-->
+<body>
+    <!--HEADER-->
+    <header>
+
+        <!--TITULO-->
+        <div>
+            <h1>Aplicação Web e Móveis: TRABALHO</h1>
+        </div>
+
+        <!--MENU DE INFORMACOES-->
+        <nav id="menu">
+            <a href="index.html" class="outros">Sobre Mim</a>
+            <a href="formação.html" class="outros">Formação</a>
+            <a href="portfólio.html" class="outros">Portfólio</a>
+            <a href="contato.html" class="contato">Contato</a>
+        </nav>
+
+        <!-- BOTAO PARA ESCONDER E MOSTRAR MENU -->
+        <button type="button" id="esconderMenu" onclick="esconderMenu()">↕</button>
+
+    </header>
+
+    <!--BODY-->
+    <div id="body">
+
+        <!--FORMULARIO DE CONTATO + TITULO-->
+        <div class="sub">
+            <h3>Preencha o formulário abaixo:</h3>
+        </div>
+
+        <div>
+
+            <!--FORMULARIO-->
+            <form action="" method="post"> 
+                <!--FORMULARIO FEITO COM TABELA PARA ORGANIZACAO-->
+                <table class="contato">
+
+                <!--NOME-->
+                <tr> <!--CRIACAO DE LINHA DA TABELA-->
+                <th><label for="nome">Nome:</label></th>  <!--ROTULO PARA DIFERENTES ELEMENTOS DO FORMULARIO COM TH PARA UM EFEITO DE SUBTITULO-->
+                <td><input id="nome" type="text" name="nome" placeholder="Digite seu nome" size="42" maxlength="50"></td> <!--CELULA PARA A TABELA COM ELEMENTO PARA TEXTO-->
+                <!-- ID PARA JAVASCRIPT, NAME PARA VINCULAR AO LABEL, PLACEHOLDER APARECERA NA CAIXA DE TEXTO , E TEMANHOS-->
+                </tr>
+
+
+                <!--E-MAIL-->
+                <tr>
+                <th><label for="email">E-mail:</label></th>
+                <td><input id="email" type="email" name="email" placeholder="Digite seu E-mail" size="42" maxlength="50" ></td> <!--CELULA PARA A TABELA COM ELEMENTO PARA EMAIL-->
+                </tr>
+
+                <!--MENSAGEM-->
+                <tr>
+                <th><label for="mensagem">Mensagem:</label></th>
+                <td><textarea id="msg" name="mensagem" rows="5" cols="40" placeholder="Digite sua mensagem"></textarea></td>
+                </tr>
+
+                <!--ENVIAR COM VALOR ONCLICK PARA O JAVASCRIPT-->
+                <tr>
+                <td></td>
+                <td><button type="button" class="button" onclick="validarFormulario()">Enviar</button></td> <!--CELULA PARA A TABELA COM ELEMENTO PARA BOTAO-->
+                </tr>
+                </table>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!--FOOTER-->
+    <footer class="fcontato">
+        <br><b>Aluno:</b> Khadija Jamal Omais <b>RU:</b> 5482002
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,262 @@
+/* LIMPAR FORMATACOES GERAIS */
+*{                                      /* ELEMENTO GERAL*/
+    margin: 0;                         /*CONFIGURA ESPACAMENTO ENTRE A BORDA E A POSICAO*/
+    padding: 0;
+    box-sizing: border-box;            /*DELIMITA CERTOS ELEMENTOS(PADDING, BORDER)*/
+}
+
+/* CABECALHO GERAL*/
+header{                                 /* CHAMA POR TAG*/
+    text-align: center;                /*ALINHA TEXTO PARA O CENTRO*/
+    background-color: lightcoral;    /*COLOCA COR DE FUNDO*/
+    padding: 30px 30px 0px 30px;       /*CONFIGURA ESPACAMENTO ENTRE O TEXTO E A BORDA*/
+    position: relative;                /*POSICAO RELATIVA A SUA POSICAO DO DOCUMENTO 'PAI'*/
+    height: auto;                      /*ALTURA LEVA ESPACO AUTOMATICO RELATIVO AO CONTEUDO*/
+}
+
+/*TITULO DA PAGINA*/
+h1{
+    padding: 10px;
+    color: wheat;                                 /*COR DA LETRA*/
+    font-weight: bold;                              /*ESPESSURA DA LETRA*/
+    font-size: 40px;                                /*TAMANHO DA LETRA*/
+    font-family: 'Times New Roman', Times, serif;   /*FAMILIA OU ESTILO DA LETRA*/
+}
+
+/*MENU GERAL*/
+nav{
+    padding-top: 10px;          /*CONFIGURA ESPACAMENTO ENTRE O TEXTO E A BORDA MAS SOMENTE NO TOPO*/
+    margin: 0 auto;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* BOTAO DE ESCONDER E MOSTRAR MENU */
+#esconderMenu{                          /* CHAMA POR ID */
+    top: 155px;                         /*INCREMENTA POSICAO AO TOPO*/
+    background: lightcoral;
+    float: right;                       /*FLUTUA O ELEMENTO PARA A DIREITA*/
+    color: wheat;
+    font-size: 20px;
+    margin-top: -50px;                  /*CONFIGURA ESPACAMENTO ENTRE A BORDA E A POSICAO DO TOPO, COM O NUMERO NEGATIVO: PARA BAIXO*/
+    width: 50px;                        /*TAMANHO HORIZONTAL*/
+    padding: 10px;                      
+    border: none;                       /*CONFIGURA ESPACAMENTO ENTRE O PADDING E A MARGIN*/
+}
+
+/* BOTAO DE ESCONDER E MOSTRAR MENU QUANDO MOUSE PASSAR POR CIMA */
+#esconderMenu:hover{                    /* ID COM PASEUDOCLASSE, QUANDO PASSA O MOUSE POR CIMA*/
+    color: lightcoral;
+    background: wheat;
+    border-radius: 5px;                 /* BORDAS ARREDONDADAS */
+    transition: all 0.2s ease;          /* TRANSICAO QUANDO PASSAR O MOUSE, ONDE A COR E SUBSTITUIDA LENTAMENTE */
+}
+
+/*ESTILO PARA ELEMENTOS DO MENU COM PSEUDOCLASSES*/
+nav a:link, nav a:visited{                          /*CHAMA POR LINK NA TAG COM PSEUDOCLASSE, LINKS VISITADOS OU NAO*/
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;                          /* REMOVE A DECORACAO PADRAO DE LINKS*/
+    color: wheat;
+    padding: 10px 25px 15px 25px;
+    margin: 0 35px;
+    display: inline-block;                          /*MOSTRA ELEMENTOS LADO A LADO*/
+    vertical-align: bottom;                         /* ALINHA ELEMENTO VERTICALMENTE PARA BAIXO*/
+}
+
+nav a.outros:hover{                                 /* ELEMENTO CHAMADO POR TAG, LINK E CLASSE*/   
+    color: lightcoral;
+    background: wheat;
+    border-radius: 5px 5px 0px 0px;
+    transition: all 0.2s ease;
+}
+
+nav a.sobremim, nav a.formação, nav a.portfolio, nav a.contato{  /*LINKS DE DIFERENTES PAGINAS HTML PARA QUE O LINK FIQUE DESTACADO EM SUA PAGINA RESPECTIVA*/
+    color: lightcoral;
+    background: wheat;
+    font-size: 23px;
+    border-radius: 5px 5px 0px 0px;
+}
+
+/*BODY GERAL COM FOOTER*/
+body{
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+
+    /*ADICIONADO PARA QUE O FOOTER FIQUE 'COLADO' A PARTE INFERIOR DA TELA EM QUALQUER DISPOSITIVO*/
+    display: flex;                   /*MUDA PARA FLEXBOX, ITEMS ORGANIZADO HORIZONTALMENTE*/                  
+    flex-direction: column;          /*COLOCA ITEMS DE CIMA PARA BAIXO, VERTICALMENTE, PARA 'COMBATER' O FLEXBOX*/
+    min-height: 100vh;              /*ELEMENTOS COMPLETAM 100% DO ESPACO DA TELA DO DISPOSITIVO*/
+}
+
+/*ID DO BODY, SEM FOOTER*/
+#body{
+    width: 802px;
+    height: 500px;                          /*ALTURA*/
+    margin: 0 auto;
+    padding: 15px 25px;
+    background: wheat;
+    text-align: justify;                    /* ALINHA O TEXTO IGUALMENTE ENTRE A MARGIN ESQUERDA E DIREITA*/
+    border-radius: 0px 0px 10px 10px;
+    margin-bottom: 80px;                    /*CONFIGURA ESPACAMENTO ENTRE A BORDA E A POSICAO DE BAIXO*/
+
+    /*ADICIONADO PARA QUE O FOOTER FIQUE 'COLADO' A PARTE INFERIOR DA TELA EM QUALQUER DISPOSITIVO*/
+    flex: 1;                                /*ARRUMA QUALQUER AREA DE SOBRA*/
+}
+
+/* CLASSE DO H3, SUBTITULO */
+.sub{
+    font-size: 19px;
+    color: lightcoral;
+    padding-bottom: 5px;
+    text-decoration: underline;            /*ADICIONA DECORACAO DE TEXTO, LINHA EM BAIXO*/
+}
+
+/* CLASSE DOS PARAGRAFOS */
+.p{
+    font-size: 17px;
+    padding-bottom: 20px;                  /*CONFIGURA ESPACAMENTO ENTRE O TEXTO E A BORDA DO TEXTO, SOMENTE EM BAIXO/ESPACAMENTO ENTRE 2 TEXTOS*/
+     
+}
+
+/* TABELA DA PAGINA DE PORTFOLIO, ESTILO GERAL DA TABELA */
+table.portfolio{                    /*TAG COM CLASSE, PARA DIFERENCIAR TABELA PORTFOLIO E CONTATO*/
+    margin-left: auto;              /*ESPACAMENTO DA MARGIN PARA A ESQUERDA DE ACORDO COM O TAMANHO DA TABELA*/
+    margin-right: auto;             /*ESPACAMENTO DA MARGIN PARA A DIREITA DE ACORDO COM O TAMANHO DA TABELA*/
+    border-collapse: separate;      /*SEPARA A BORDA DAS CELULAS DA TABELA*/
+    border-spacing: 60px;           /*DISTANCIA ENTRE BORDAS*/
+    text-align: center;
+}
+
+/* ESTILO PARA LINKS DENTRO DA TABELA COM PSEUDOCLASSES*/
+table.portfolio a:link, table.portfolio a:visited{
+    font-size: 25px;
+    color: lightcoral;
+    text-decoration: none;
+}
+
+table.portfolio a:hover{
+    text-decoration: underline;    /*SUBLINHA O TEXTO QUANDO O MOUSE PASSA POR CIMA*/
+}
+
+/* TABELA DA PAGINA DE CONTATO, ESTILO GERAL PARA TABELA COM O FORMULARIO E FORMULARIO */
+table.contato{
+    font-size: 17px;
+    padding-bottom: 20px;
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+
+form{
+    display: grid;      /*TORNA EM UM 'CONTAINER'*/
+    gap: 16px;          /*ESPACAMENTO*/
+}
+
+/*ESTILO DE ELEMENTOS ESPECIFICOS DENTRO DO FORMULARIO*/
+label{                           /*NOME DOS ELEMENTOS DO FORMULARIO*/
+    text-transform: uppercase;   /*TRANSFORMA TEXTO EM LETRAS MAIUSCULAS*/
+    font-size: 17px;
+    color: lightcoral;
+}
+
+
+input, .button, textarea{         /*TAG DO INPUT, CLASSE DO BOTAO(PARA DIFERENCIAR DO OUTRO BOTAO), E TAG TEXTAREA*/
+    border: none;
+    background: beige;
+    border-radius: 30px;
+    padding: 10px;
+    width: 500px;
+    font: inherit;               /*HERDAR ESTILO DE LETRA DOS DEMAIS ELEMENTOS*/
+}
+
+.button{
+    background: lightcoral;
+    color: wheat;
+    width: 100px;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 80%;
+    font-weight: bold;
+}
+
+textarea{
+    border-radius: 20px;
+    resize: none;                /*TEXTAREA NAO EXPANDE MANUAMENTE PELO USUARIO*/
+}
+
+/*QUANDO CLICAR PARA ESCREVER NO FORMULARIO ELEMENTOS NAO MUDARAO DE COR*/
+input:focus, textarea:focus{    /*PSEUDOCLASSE USADO QUANDO O USUARIO SELECIONAR*/
+    outline: none;              /*SEM CONTORNO*/
+    background: beige;
+    border: 1px solid gray;
+}
+
+/* FOOTER */
+footer{
+    clear: both;                /*FORCA FOOTER PARA BAIXO DE OUTROS ELEMENTOS */
+    text-align: center;
+    padding: 10px;
+    background: lightcoral;
+    color: wheat;
+    height: 80px;
+    padding-top: 30px;
+    font-size: 17px;
+}
+
+footer.fcontato{            /*PADDING DIFERENTE ESPECIFICO PARA A PAGINA CONTATO */
+    padding-top: 10px;
+}
+
+/* CODIGO NECESSARIO PARA UMA TELA DE TAMANHO DIFERENTE */
+@media (max-width: 900px) {
+
+    /* DIMINUI ESPACO ENTRE ELEMENTOS NO MENU*/
+    nav a:link, nav a:visited {
+        margin: 5px 10px;
+        padding: 8px 15px;
+    }
+
+    /* BORDAS NO MENU FICA TODAS IGUAIS, ARREDONDADAS */
+    nav a.outros:hover{
+    border-radius: 5px;
+    }
+
+    nav a.contato, nav a.portfolio, nav a.sobremim, nav a.formação{
+    border-radius: 5px;
+    }
+
+    /* FAZ COM QUE TITULO FIQUE MENOR QUANDO A TELA DIMINUI */
+    h1 {
+        font-size: 32px;
+    }
+
+    /* REMOVE O BOTAO DA DIREITA DO MENU PARA BAIXO QUANDO TELA DIMINUI*/
+    #esconderMenu {
+        position: static;
+        display: block;
+        margin: 15px auto;
+        float: none;
+    }
+
+    /* CAIXA DE CONTEUDO EXPANDE/DIMINUE */
+    #body {
+        width: 95%;     
+        height: auto;     
+    }
+
+    /*DIMINUI ESPACO ENTRE CELULAS E CERTIFUCA QUE ELEMENTOS FIQUEM DENTRO DA CAIXA DE CONTEUDO */
+    table {
+        border-spacing: 15px;
+        width: 100%;          
+    }
+    
+    /* ARRUMA O TAMANHO DOS LINKS */
+    table a:link, table a:visited {
+        font-size: 20px;      
+    }
+
+    /*DIMINUE INPUT E TEXTAREA */
+    input, textarea {
+        width: 100%;   
+    }
+
+}
